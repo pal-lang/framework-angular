@@ -56,7 +56,7 @@ test("without its engine the framework says what it lacks (W004) and reads the c
   ] as const) {
     await t.test(folder, async (t) => {
       assert.deepEqual(await read(project(t, { engineFolder: folder })), {
-        warnings: [["W004", "pal.toml", 5, `A plugin the source uses needs a plugin that is not there. \`@pal-lang/framework-angular@0.1.0\` (framework/angular) needs tpl-engine/angular, which ${why}`]],
+        warnings: [["W004", "pal.toml", 5, `A plugin the source uses needs a plugin that is not there. \`@pal-lang/framework-angular@0.1.1\` (framework/angular) needs tpl-engine/angular, which ${why}`]],
         files: ["src/app.ts"],
         symbols: ["App", "App.save"],
         uses: [],

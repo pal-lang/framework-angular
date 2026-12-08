@@ -1,6 +1,6 @@
 {
   "name": "@pal-lang/framework-angular",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "PAL framework plugin for Angular: the class members a component's template names, as uses.",
   "license": "Apache-2.0",
   "keywords": [
@@ -72,8 +72,8 @@
     "@babel/types": "^7.29.11",
     "@types/babel__traverse": "^7.28.0",
     "@types/node": "^24.19.2",
-    "@pal-lang/cli": "0.1.0",
-    "@pal-lang/sdk": "0.1.0",
+    "@pal-lang/cli": "0.1.1",
+    "@pal-lang/sdk": "0.1.1",
     "typescript": "^7.0.2"
   },
   "dependencies": {
