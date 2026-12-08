@@ -1,0 +1,7 @@
+<h1>{{ heading }}</h1>
+<p [class]="tone"></p>
+<ul>
+  @for (row of rows; track row) {
+    <li>{{ row.label }}</li>
+  }
+</ul>
